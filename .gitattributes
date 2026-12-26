@@ -1,0 +1,4 @@
+*.sc binary
+*.png binary
+*.md text eol=lf
+LICENSE text eol=lf
