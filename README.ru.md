@@ -4,19 +4,25 @@
 
 Шаблон для проектирования оснастки под настрачивание этикеток, липучек, строп и другие операции на JACK 1906. Сделайте копию, выберите лапку или прижим и постройте сменную пластину с готовым соединением «ласточкин хвост».
 
-[**Скачать SolidCraft · Русский**](https://github.com/maratazizov/jack-1906-tooling/releases/latest/download/JACK-1906-SolidCraft-RU.zip)　 [**SolidCraft · English**](https://github.com/maratazizov/jack-1906-tooling/releases/latest/download/JACK-1906-SolidCraft-EN.zip)　 [**STEP · Fusion и другие САПР**](https://github.com/maratazizov/jack-1906-tooling/releases/latest/download/JACK-1906-STEP.zip)
+| Программа | Скачать | В архиве |
+| --- | --- | --- |
+| Для SolidCraft | [Русский](https://github.com/maratazizov/jack-1906-tooling/releases/latest/download/JACK-1906-SolidCraft-RU.zip) · [English](https://github.com/maratazizov/jack-1906-tooling/releases/latest/download/JACK-1906-SolidCraft-EN.zip) | Шаблон, сборка, профили, отдельные компоненты и мерки |
+| Для Autodesk Fusion | [Русский](https://github.com/maratazizov/jack-1906-tooling/releases/download/fusion-edu-v0.1.0/JACK-1906-F3D-Education-RU.zip) · [English](https://github.com/maratazizov/jack-1906-tooling/releases/download/fusion-edu-v0.1.0/JACK-1906-F3D-Education-EN.zip) | [Учебный комплект F3D](https://github.com/maratazizov/jack-1906-tooling/releases/tag/fusion-edu-v0.1.0) с автономной сборкой и 17 отдельными моделями |
+| Для других САПР | [STEP на русском](https://github.com/maratazizov/jack-1906-tooling/releases/latest/download/JACK-1906-STEP-RU.zip) · [STEP на английском](https://github.com/maratazizov/jack-1906-tooling/releases/latest/download/JACK-1906-STEP.zip) | Геометрия для обмена без истории построения |
 
 <img src="images/assembly-hero.png" alt="Прижим GS, арка и синяя базовая платформа для быстрой смены оснастки" width="720">
 
 *Прижим GS, арка и базовая платформа. К передней части синей платформы присоединяется сменная пластина, которую вы спроектируете.*
 
-## С чего начать
+## С чего начать в SolidCraft
 
 1. Распакуйте архив целиком. Сохраните расположение папок, чтобы SolidCraft нашёл связанные детали.
 2. Скопируйте `Оснастка/Шаблон оснастки.sc` под новым именем в той же папке. Откройте копию в SolidCraft 0.69.2.
 3. Оставьте видимым один вариант прижима, найдите эскиз «Рабочее поле» и выберите нужный контур в «Профилях лапок». В [инструкции](docs/quick-start.ru.md) есть последовательность построения и первый запрос к ИИ.
 
-**Для Autodesk Fusion** скачайте STEP и импортируйте нужные детали. Исходный проект Fusion планируется выпустить отдельно. В STEP нет истории построения и эскизов SolidCraft.
+**Учебная сборка для Autodesk Fusion.** Распакуйте ZIP и откройте `JACK-1906-Assembly-RU.f3d`. В файле `00-START.txt` есть задание по выбору прижима, в папке `Parts` — отдельные компоненты. В сборке 36 твёрдых тел и эскиз поля 60 × 50 мм. Эскизы профилей и калибры из комплекта SolidCraft в неё не входят.
+
+Модели F3D созданы с образовательной лицензией и предоставляются бесплатно для изучения принципов проектирования оснастки. Соблюдайте [применимые условия Autodesk](https://www.autodesk.com/company/terms-of-use/en/offering-types-and-benefits). Возможность коммерческого использования этих F3D не подтверждена.
 
 ## Что входит в комплект
 
@@ -39,3 +45,7 @@
 Свою оснастку можно продавать, её CAD-модели можно оставить закрытыми или распространять на собственных условиях. См. [дополнительное разрешение](FIXTURE-PERMISSION.md). Сам комплект распространяется по лицензии [MIT + NO CLAUDE 1.0](LICENSE).
 
 Автор независимого проекта — [Марат Азизов](https://github.com/maratazizov). Названия машин приведены для обозначения исходного оборудования.
+
+Разрешение автора распространяется на принадлежащие ему права и не отменяет условий третьих лиц.
+
+Autodesk и Autodesk Fusion — товарные знаки группы компаний Autodesk. Марат Азизов не связан с Autodesk.
